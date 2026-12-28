@@ -1,0 +1,8 @@
+{
+  "title": "EEG Crystal 9th Nucleus",
+  "description": "Eight crystal lights in a ring and a ninth in the middle. Classical toy simulation of an 8-element crystal headband with 9th nucleus inverter (+,-,+), material proxies (Q, piezoelectric g, dielectric eps), identity fingerprint and dual identity+consent gate. Synthetic EEG-like signals only; no brain, consciousness, quantum or medical claim.",
+  "creators": [{"name": "Brisson, Jean-Francois", "affiliation": "Spark AI NLP"}],
+  "license": "AGPL-3.0-only",
+  "upload_type": "software",
+  "keywords": ["classical simulation", "kuramoto", "crystallization proxy", "dual gate", "toy model"]
+}

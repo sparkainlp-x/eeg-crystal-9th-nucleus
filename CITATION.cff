@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "EEG Crystal 9th Nucleus"
+message: "Classical toy simulation; synthetic signals only."
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-Francois"
+    affiliation: "Spark AI NLP"
+license: AGPL-3.0-only
+version: "0.2.0"
+date-released: "2026-12-28"
